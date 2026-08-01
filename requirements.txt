@@ -1,0 +1,11 @@
+# Proyecto 2107 - Diagnostico y analisis predictivo de una planta fotovoltaica
+# Versiones con las que se desarrollo y verifico el notebook.
+
+pandas==2.2.3
+numpy==1.26.4
+matplotlib==3.10.3
+seaborn==0.13.2
+scipy==1.15.3
+scikit-learn==1.8.0
+statsmodels==0.14.6
+jupyter==1.1.1

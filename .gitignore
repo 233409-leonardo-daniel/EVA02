@@ -1,0 +1,32 @@
+# ---- Datos --------------------------------------------------------------
+# El CSV pesa ~418 MB y supera el limite de 100 MB por archivo de GitHub.
+# El README documenta donde colocarlo.
+datos/*.csv
+datos/*.zip
+*.csv.gz
+
+# ---- Salidas generadas --------------------------------------------------
+# Se reproducen ejecutando `python main.py`; no tiene sentido versionarlas.
+figuras/
+resultados/
+
+# ---- Python -------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# ---- Jupyter ------------------------------------------------------------
+.ipynb_checkpoints/
+
+# ---- Sistema operativo --------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Editores -----------------------------------------------------------
+.vscode/
+.idea/
